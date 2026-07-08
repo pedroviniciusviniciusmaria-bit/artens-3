@@ -1,0 +1,235 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+@font-face {
+  /* FONTE DO TITULO */
+  font-family: Molle;
+  src: url("fonts/Molle-Italic.ttf") format("truetype");
+}
+.inicio {
+  /* INICIO HEADER */
+  display: flex;
+  justify-content: space-between;
+  padding: 2%;
+  background-color: rgb(254, 255, 255);
+  transition: 0.4s;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.323);
+}
+.inicio2,
+.inicio3 {
+  /* AS INFORMAÇÔES DA NAV */
+  font-size: 22px;
+  gap: 20px;
+  display: flex;
+  margin-left: 10%;
+  margin-right: 10%;
+  transition: 0.4s;
+  font-family: arial;
+}
+.inicio a:hover {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  transition: transform 0.4s;
+  transform: scale(1);
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+.inicio2 img {
+  /* LOGO DA NAV */
+  border-radius: 8px;
+  position: absolute;
+  left: -45px;
+  top: -10px;
+}
+.inicio a {
+  /* INICIO HEADER   */
+  text-decoration: none;
+  font-family: none;
+  gap: 20px;
+  color: rgb(0, 0, 0);
+  transition: transform 0.4s;
+  transform: scale(1);
+}
+.inicio span {
+  /* JUNTE SE A NOS */
+  border: 1px solid rgb(0, 0, 0);
+  padding: 10px;
+  border-radius: 8px;
+}
+.inicio a:hover {
+  transition: 0.4s;
+}
+body {
+  /* PLANO DE FUNDO ANIMADO */
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, rgb(177, 243, 255), rgb(46, 94, 255));
+  position: relative;
+}
+section {
+  /* SEÇÃO DO MEIO */
+  background-color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 5%;
+}
+.introdução {
+  /* TEXTO DE INTRODÇÂO + O NOME DO ARTENS */
+  display: flex;
+  justify-content: center;
+  padding-bottom: 5%;
+}
+h1 span {
+  /* NOME DO SITE */
+  font-family: Molle;
+  font-size: 70px;
+  color: rgb(47, 159, 244);
+  border-bottom: 2px solid rgb(47, 159, 244);
+}
+h1 {
+  /* TEXTO */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: normal;
+}
+section video {
+  margin-top: 15%;
+  border-radius: 15px;
+  border: 1px solid rgba(26, 209, 255, 0.973);
+  padding: 2%;
+  background: linear-gradient(
+    135deg,
+    rgba(102, 237, 255, 0.596),
+    rgba(250, 175, 89, 0.534)
+  );
+  position: relative;
+}
+.navegue {
+  margin-top: 70px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 22px;
+  border: 1px solid black;
+  padding: 2%;
+  margin-left: 25%;
+  margin-right: 25%;
+  border-radius: 12px;
+  background-color: white;
+}
+.video::before {
+  content: "";
+  top: 500px;
+  bottom: 900px;
+  left: 150px;
+  right: 150px;
+  position: absolute;
+  background: linear-gradient(
+    90deg,
+    rgba(102, 237, 255, 0.61),
+    rgba(255, 57, 123, 0.267),
+    rgba(255, 208, 137, 0.445),
+    rgba(102, 237, 255, 0.61)
+  );
+  background-size: 300% 300%;
+  border-radius: 30px;
+  z-index: 0;
+  filter: blur(35px);
+  animation: rodar-ne-pai 10s linear infinite alternate;
+}
+@keyframes rodar-ne-pai {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 500% 50%;
+  }
+}
+.introdução2 {
+  /* TEXTO DO MANOEL BIEBER */
+  margin-top: 5%;
+  text-align: left;
+  display: flex;
+  justify-content: left;
+  flex-direction: column;
+  padding-left: 2%;
+  border-left: 1px solid rgb(0, 0, 0);
+  padding-bottom: 5%;
+  font-family: arial;
+}
+.introdução2 img {
+  /* MANOEL BIEBER */
+  border-radius: 50%;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.644);
+}
+.introdução2 span {
+  /* NOME DO MANOEL BIEBER */
+  margin-top: -5%;
+  margin-left: 8%;
+  font-size: 18px;
+  font-weight: normal;
+  font-family: arial;
+}
+.tempo{
+  color: rgb(121, 121, 121);
+   margin-top: 1;
+   font-size: 16px;
+}
+footer {
+  /* O RODAPE/CAIXA PRETA */
+  background-color: black;
+  padding: 8%;
+}
+.footernav {
+  /* A NAV QUE TEM OS LINKS */
+  justify-content: center;
+  gap: 2%;
+  display: flex;
+}
+.footernav a {
+  /* OS LINKS DA NAV */
+  padding: 1%;
+  color: aliceblue;
+  text-decoration: none;
+  margin-top: 1%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.footernavlink:hover {
+  text-decoration: underline;
+  background-color: rgb(31, 31, 31);
+  transition: transform 0.3s;
+}
+.redesocial span {
+  position: absolute;
+  color: white;
+  margin-top: 32px;
+  margin-left: -25%;
+}
+.redesocial {
+  display: flex;
+  justify-content: center;
+}
+.redesocial a {
+  transition: 0.3s;
+  text-decoration: none;
+}
+.redesocial img {
+  transition: transform 0.3s;
+  border-radius: 50%;
+}
+.redesocial img:hover {
+  transform: scale(1.1);
+  box-shadow: 1px 1px 10px rgba(255, 255, 255, 0.274);
+}
